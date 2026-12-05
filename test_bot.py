@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 from bot import Membership, NICK, RANDOM, ROOM, RoomBot
 from relay import delivery_plan, nickname, rich_post, unpack, utf16
-from telegram import APIError, Skipped, Telegram
+from haos_api import APIError, Skipped, Telegram
 
 
 class FakeTelegram:

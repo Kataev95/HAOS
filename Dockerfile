@@ -5,7 +5,7 @@ ENV PYTHONUNBUFFERED=1 \
     ROOM_DB=/app/data/room.sqlite3
 
 WORKDIR /usr/src/haos
-COPY bot.py relay.py telegram.py ./
+COPY bot.py relay.py haos_api.py ./
 RUN mkdir -p /app/data
 
 CMD ["python", "-u", "bot.py"]

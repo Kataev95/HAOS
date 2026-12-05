@@ -12,7 +12,7 @@ import sqlite3
 import time
 
 from relay import delivery_plan, nickname, rich_post, unpack
-from telegram import APIError, Skipped, Telegram
+from haos_api import APIError, Skipped, Telegram
 
 
 ENTER, LEAVE, NICK, ROOM = "🚪 Войти", "⏸ Выйти", "✏️ Сменить ник", "👥 Хаос"
